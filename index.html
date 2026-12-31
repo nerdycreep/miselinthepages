@@ -139,7 +139,7 @@ function seal(a){say(a[0],()=>{bar.innerHTML='';const b=btn('🔒 Hold to seal',
 function cd(){let n=5;bar.innerHTML='';const b=btn('Tap 5','big');b.onclick=()=>{ini();n--;sfx(300+(5-n)*110,.16,'square');if(n>0){b.textContent='Tap '+n;return}bar.innerHTML='';add('🎆 2027!',1);setTimeout(step,500)}}
 function wish(end){bar.innerHTML='<input id="wish" maxlength="40" placeholder="Your wish for 2027…"><button id="send">➤</button>';
   $('wish').oninput=()=>{ini();clk()};$('wish').onkeydown=e=>{if(e.key==='Enter')$('send').click()};$('send').onclick=()=>{const w=$('wish').value.trim();if(!w)return;ini();bar.innerHTML='';add(w,1);barrage(7);
-    setTimeout(()=>say(end,()=>{const a=document.createElement('a');a.className='chip go';a.target='_blank';a.rel='noopener';a.textContent='Send via Telegram';a.href='https://t.me/share/url?url='+encodeURIComponent('🎆')+'&text='+encodeURIComponent('My wish for 2027 “'+w+'” 🎆');bar.append(a);btn('Replay').onclick=()=>location.reload()}),1200)}}
+    setTimeout(()=>say(end,()=>{const a=document.createElement('a');a.className='chip go';a.target='_blank';a.rel='noopener';a.textContent='Send via Telegram';a.href='https://t.me/duskjoe?url='+encodeURIComponent('🎆')+'&text='+encodeURIComponent('My wish for 2027 “'+w+'” 🎆');bar.append(a);btn('Replay').onclick=()=>location.reload()}),1200)}}
 
 // fireworks
 const cv=$('fx'),g=cv.getContext('2d');let W,H,P=[],RK=[];
